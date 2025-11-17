@@ -1,0 +1,394 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Đồng hồ thông minh Series 5",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400",
+      "price": 3500000,
+      "rating": 4.8,
+      "reviewCount": 85,
+      "category": "Điện tử",
+      "description": "Đồng hồ thông minh chống nước, đo nhịp tim và theo dõi vận động."
+    },
+    {
+      "id": "3",
+      "name": "Giày chạy bộ Ultralight",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+      "price": 1850000,
+      "rating": 4.6,
+      "reviewCount": 210,
+      "category": "Thời trang",
+      "description": "Giày thể thao siêu nhẹ, thoáng khí, thích hợp cho chạy bộ đường dài."
+    },
+    {
+      "id": "4",
+      "name": "Balo Laptop Chống Nước",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+      "price": 650000,
+      "rating": 4.4,
+      "reviewCount": 56,
+      "category": "Phụ kiện",
+      "description": "Balo thiết kế hiện đại, ngăn chống sốc cho laptop 15.6 inch."
+    },
+    {
+      "id": "5",
+      "name": "Bàn phím cơ Gaming RGB",
+      "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=400",
+      "price": 1200000,
+      "rating": 4.7,
+      "reviewCount": 142,
+      "category": "Điện tử",
+      "description": "Bàn phím cơ switch xanh, đèn LED RGB 16 triệu màu tùy chỉnh."
+    },
+    {
+      "id": "6",
+      "name": "Kính mát Aviator Cổ điển",
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400",
+      "price": 450000,
+      "rating": 4.3,
+      "reviewCount": 32,
+      "category": "Thời trang",
+      "description": "Kính mát chống tia UV400, gọng kim loại bền bỉ."
+    },
+    {
+      "id": "7",
+      "name": "Loa Bluetooth Mini",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400",
+      "price": 590000,
+      "rating": 4.5,
+      "reviewCount": 98,
+      "category": "Điện tử",
+      "description": "Loa nhỏ gọn, âm bass mạnh mẽ, pin trâu 12 giờ."
+    },
+    {
+      "id": "8",
+      "name": "Bình giữ nhiệt Inox 500ml",
+      "image": "https://images.unsplash.com/photo-1602143407151-01114192003f?w=400",
+      "price": 220000,
+      "rating": 4.9,
+      "reviewCount": 315,
+      "category": "Gia dụng",
+      "description": "Giữ nóng 8h, giữ lạnh 12h, chất liệu thép không gỉ an toàn."
+    },
+    {
+      "id": "9",
+      "name": "Áo Hoodie Unisex",
+      "image": "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=400",
+      "price": 420000,
+      "rating": 4.2,
+      "reviewCount": 67,
+      "category": "Thời trang",
+      "description": "Áo nỉ cotton dày dặn, form rộng thoải mái, nhiều màu sắc."
+    },
+    {
+      "id": "10",
+      "name": "Máy pha cà phê Espresso",
+      "image": "https://images.unsplash.com/photo-1520970014086-2208d157c9e2?w=400",
+      "price": 3890000,
+      "rating": 4.7,
+      "reviewCount": 45,
+      "category": "Gia dụng",
+      "description": "Máy pha cà phê gia đình, áp suất chuẩn Ý, tạo bọt sữa mịn."
+    },
+    {
+      "id": "11",
+      "name": "Chuột không dây Silent",
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400",
+      "price": 350000,
+      "rating": 4.4,
+      "reviewCount": 112,
+      "category": "Điện tử",
+      "description": "Chuột không dây chống ồn, kết nối ổn định, pin 12 tháng."
+    },
+    {
+      "id": "12",
+      "name": "Thảm tập Yoga TPE",
+      "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400",
+      "price": 290000,
+      "rating": 4.6,
+      "reviewCount": 180,
+      "category": "Thể thao",
+      "description": "Thảm 2 lớp chống trượt, chất liệu TPE thân thiện môi trường."
+    },
+    {
+      "id": "13",
+      "name": "Đèn bàn học chống cận",
+      "image": "https://images.unsplash.com/photo-1534234828563-0252173792eb?w=400",
+      "price": 480000,
+      "rating": 4.5,
+      "reviewCount": 76,
+      "category": "Gia dụng",
+      "description": "Đèn LED bảo vệ mắt, 3 chế độ sáng, điều khiển cảm ứng."
+    },
+    {
+      "id": "14",
+      "name": "Túi xách da nữ",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400",
+      "price": 950000,
+      "rating": 4.3,
+      "reviewCount": 44,
+      "category": "Thời trang",
+      "description": "Túi da tổng hợp cao cấp, thiết kế sang trọng, phù hợp công sở."
+    },
+    {
+      "id": "15",
+      "name": "Sạc dự phòng 20000mAh",
+      "image": "https://images.unsplash.com/photo-1609592809076-5d6128e89eb8?w=400",
+      "price": 550000,
+      "rating": 4.8,
+      "reviewCount": 220,
+      "category": "Phụ kiện",
+      "description": "Sạc nhanh 2 chiều, dung lượng lớn, an toàn cháy nổ."
+    },
+    {
+      "id": "16",
+      "name": "Chậu cây để bàn",
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400",
+      "price": 150000,
+      "rating": 4.7,
+      "reviewCount": 89,
+      "category": "Trang trí",
+      "description": "Cây lưỡi hổ mini kèm chậu sứ, lọc không khí tốt."
+    },
+    {
+      "id": "17",
+      "name": "Máy ảnh lấy liền Instax",
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400",
+      "price": 1990000,
+      "rating": 4.6,
+      "reviewCount": 53,
+      "category": "Điện tử",
+      "description": "Máy ảnh chụp lấy ngay, thiết kế retro, dễ sử dụng."
+    },
+    {
+      "id": "18",
+      "name": "Ghế văn phòng Ergonomic",
+      "image": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=400",
+      "price": 2500000,
+      "rating": 4.5,
+      "reviewCount": 28,
+      "category": "Nội thất",
+      "description": "Ghế lưới thoáng lưng, hỗ trợ cột sống, ngả lưng 135 độ."
+    },
+    {
+      "id": "19",
+      "name": "Son môi Matte",
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400",
+      "price": 320000,
+      "rating": 4.4,
+      "reviewCount": 156,
+      "category": "Làm đẹp",
+      "description": "Son lì lâu trôi, màu sắc thời thượng, dưỡng ẩm môi."
+    },
+    {
+      "id": "20",
+      "name": "Vợt cầu lông Carbon",
+      "image": "https://images.unsplash.com/photo-1626224583764-847649623bfb?w=400",
+      "price": 890000,
+      "rating": 4.3,
+      "reviewCount": 62,
+      "category": "Thể thao",
+      "description": "Vợt nhẹ, độ căng cao, phù hợp cho người chơi phong trào."
+    },
+    {
+      "id": "21",
+      "name": "Tai nghe Gaming Headset",
+      "image": "https://images.unsplash.com/photo-1599669454699-248893623440?w=400",
+      "price": 750000,
+      "rating": 4.5,
+      "reviewCount": 91,
+      "category": "Điện tử",
+      "description": "Tai nghe chụp tai có mic, âm thanh vòm 7.1, đệm tai êm ái."
+    },
+    {
+      "id": "22",
+      "name": "Nồi chiên không dầu 5L",
+      "image": "https://images.unsplash.com/photo-1626161869885-9b5452a3153a?w=400",
+      "price": 1590000,
+      "rating": 4.8,
+      "reviewCount": 230,
+      "category": "Gia dụng",
+      "description": "Nồi chiên công nghệ Rapid Air, giảm 80% lượng dầu mỡ."
+    },
+    {
+      "id": "23",
+      "name": "Webcam Full HD 1080p",
+      "image": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=400",
+      "price": 790000,
+      "rating": 4.4,
+      "reviewCount": 45,
+      "category": "Điện tử",
+      "description": "Webcam nét cao, tích hợp micro lọc ồn, cắm là chạy."
+    },
+    {
+      "id": "24",
+      "name": "Áo khoác Jeans Nam",
+      "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=400",
+      "price": 650000,
+      "rating": 4.5,
+      "reviewCount": 88,
+      "category": "Thời trang",
+      "description": "Áo khoác bò phong cách bụi bặm, vải denim bền màu."
+    },
+    {
+      "id": "25",
+      "name": "Bộ sách Phát triển bản thân",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400",
+      "price": 350000,
+      "rating": 4.9,
+      "reviewCount": 412,
+      "category": "Sách",
+      "description": "Combo 3 cuốn sách kỹ năng sống bán chạy nhất năm."
+    },
+    {
+      "id": "26",
+      "name": "Nến thơm thư giãn",
+      "image": "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=400",
+      "price": 180000,
+      "rating": 4.7,
+      "reviewCount": 120,
+      "category": "Trang trí",
+      "description": "Nến sáp đậu nành tự nhiên, hương Lavender dễ ngủ."
+    },
+    {
+      "id": "27",
+      "name": "Nước hoa nam cao cấp",
+      "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=400",
+      "price": 2100000,
+      "rating": 4.6,
+      "reviewCount": 75,
+      "category": "Làm đẹp",
+      "description": "Hương gỗ đàn hương nam tính, lưu hương 12 giờ."
+    },
+    {
+      "id": "28",
+      "name": "Bộ lắp ráp Lego City",
+      "image": "https://images.unsplash.com/photo-1585366119957-e9730b6d0f60?w=400",
+      "price": 850000,
+      "rating": 4.8,
+      "reviewCount": 150,
+      "category": "Đồ chơi",
+      "description": "Đồ chơi trí tuệ cho bé, mô hình sở cảnh sát chi tiết."
+    },
+    {
+      "id": "29",
+      "name": "Tạ tay tháo lắp 10kg",
+      "image": "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?w=400",
+      "price": 450000,
+      "rating": 4.5,
+      "reviewCount": 90,
+      "category": "Thể thao",
+      "description": "Bộ tạ tay điều chỉnh trọng lượng, chất liệu gang mạ crom."
+    },
+    {
+      "id": "30",
+      "name": "Máy tính bảng Android",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400",
+      "price": 4990000,
+      "rating": 4.3,
+      "reviewCount": 67,
+      "category": "Điện tử",
+      "description": "Màn hình 10.1 inch, pin 7000mAh, phù hợp học online."
+    },
+    {
+      "id": "31",
+      "name": "Kệ sách gỗ 5 tầng",
+      "image": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=400",
+      "price": 550000,
+      "rating": 4.6,
+      "reviewCount": 210,
+      "category": "Nội thất",
+      "description": "Kệ gỗ thông tự nhiên, lắp ráp dễ dàng, chịu lực tốt."
+    },
+    {
+      "id": "32",
+      "name": "Ví da nam cầm tay",
+      "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400",
+      "price": 390000,
+      "rating": 4.4,
+      "reviewCount": 58,
+      "category": "Phụ kiện",
+      "description": "Ví da bò thật, nhiều ngăn thẻ, thiết kế slim mỏng nhẹ."
+    },
+    {
+      "id": "33",
+      "name": "Màn hình máy tính 24 inch",
+      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400",
+      "price": 3200000,
+      "rating": 4.7,
+      "reviewCount": 82,
+      "category": "Điện tử",
+      "description": "Màn hình IPS Full HD, tần số quét 75Hz, bảo vệ mắt."
+    },
+    {
+      "id": "34",
+      "name": "Robot hút bụi thông minh",
+      "image": "https://images.unsplash.com/photo-1569698134130-351320ca3642?w=400",
+      "price": 5500000,
+      "rating": 4.6,
+      "reviewCount": 105,
+      "category": "Gia dụng",
+      "description": "Tự động lập bản đồ, vừa hút vừa lau, điều khiển qua App."
+    },
+    {
+      "id": "35",
+      "name": "Kem chống nắng SPF50+",
+      "image": "https://images.unsplash.com/photo-1529940340007-8ef64fab3604?w=400",
+      "price": 280000,
+      "rating": 4.8,
+      "reviewCount": 340,
+      "category": "Làm đẹp",
+      "description": "Kem chống nắng quang phổ rộng, không gây nhờn rít."
+    },
+    {
+      "id": "36",
+      "name": "Cà phê hạt Arabica 500g",
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400",
+      "price": 250000,
+      "rating": 4.7,
+      "reviewCount": 95,
+      "category": "Thực phẩm",
+      "description": "Cà phê rang mộc nguyên chất, hương thơm nồng nàn."
+    },
+    {
+      "id": "37",
+      "name": "Mũ lưỡi trai Snapback",
+      "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400",
+      "price": 150000,
+      "rating": 4.3,
+      "reviewCount": 70,
+      "category": "Thời trang",
+      "description": "Mũ cotton thoáng khí, thêu logo nổi cá tính."
+    },
+    {
+      "id": "38",
+      "name": "Flycam Mini 4K",
+      "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=400",
+      "price": 2800000,
+      "rating": 4.5,
+      "reviewCount": 38,
+      "category": "Điện tử",
+      "description": "Flycam nhỏ gọn, camera 4K, bay 20 phút, chống rung tốt."
+    },
+    {
+      "id": "39",
+      "name": "Đàn Guitar Acoustic",
+      "image": "https://images.unsplash.com/photo-1550291652-6ea9114a47b1?w=400",
+      "price": 1800000,
+      "rating": 4.6,
+      "reviewCount": 55,
+      "category": "Nhạc cụ",
+      "description": "Đàn gỗ Mahogany, âm thanh vang ấm, tặng kèm bao da."
+    },
+    {
+      "id": "40",
+      "name": "Lều cắm trại 4 người",
+      "image": "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=400",
+      "price": 1250000,
+      "rating": 4.7,
+      "reviewCount": 42,
+      "category": "Du lịch",
+      "description": "Lều tự bung 2 lớp chống mưa, thoáng khí, dễ gấp gọn."
+    }
+  ]
+}
